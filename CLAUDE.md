@@ -4,7 +4,7 @@ Android app (Expo React Native) that turns a spoken Recording into a text Note, 
 
 ## Toolchain
 
-Pinned in `mise.toml` (Java 17, Node 24, Android SDK). The agent shell is not mise-activated: run node, java, gradle and adb through `mise exec --`. To build, install or inspect the app on the phone, use the `device-check` skill.
+Pinned in `mise.toml` (Java 17, Node 24, Android SDK). To build, install or inspect the app on the phone, use the `device-check` skill.
 
 ## Workflow: one ticket, one pull request
 

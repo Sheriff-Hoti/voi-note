@@ -7,7 +7,7 @@ description: Run and inspect voi-note on the USB-connected Galaxy A54. Use to ve
 
 The test phone is a Galaxy A54 (arm64). Prefer it to the emulator: the AVD is heavy on this PC's RAM and has segfaulted under `-gpu swiftshader_indirect`.
 
-Run every command through `mise exec --` (the agent shell is not mise-activated, and adb lives in `~/Android/Sdk/platform-tools`). Keep each call small: the Orca agent hook times out on long or concurrent calls.
+Keep each call small: the Orca agent hook times out on long or concurrent calls.
 
 ## Steps
 
